@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <%-include('./layouts/header')%>
+
+<body>
+
+    <!-- banner-body -->
+    <div class="banner-body page">
+        <div class="container-fluid" >
+            <!-- header -->
+
+            <%-include('./layouts/navbar')%>
+
+                <!-- //header -->
+                <!-- Blog -->
+                <div class=" pages w-50 mx-auto border p-3 mt-4">
+
+                    <div class="blog-form" >
+                        <div class="div">
+                            <h3 class="ghj text-center mt-3" >Add Blog</h3>
+                        </div>
+
+                        <form action="/blog/create" method="post" class="newsletter" enctype="multipart/form-data" style="color: #535353;">
+
+
+                            <% if (message && message.length> 0) { %>
+                                <div class="alert alert-warning" style="margin-top: 20px;">
+                                    <%= message %>
+                                </div>
+                                <% } %>
+
+                                    <div class="mb-3 p-4" >
+                                        <label for="exampleFormControlInput1" class="form-label">Title</label>
+                                        <input type="text" class="form-control" id="exampleFormControlInput1"
+                                            name="title">
+                                    </div>
+
+                                    <div class="mb-3 p-4" >
+                                        <label for="exampleFormControlInput1" class="form-label">Author</label>
+                                        <input type="text" class="form-control" id="exampleFormControlInput1"
+                                            name="author">
+                                    </div>
+
+                                    <div class="mb-3 p-4">
+                                        <label for="subtitle" class="form-label">Sub Title</label>
+                                        <input type="text" class="form-control" id="exampleFormControlInput1"
+                                            name="subtitle">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="exampleFormControlTextarea1" class="form-label">Content</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"
+                                            name="content"></textarea>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="formFile" class="form-label">Image</label>
+                                        <input class="form-control" type="file" id="formFile" name="image">
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary">Submit</button>
+                        </form>
+                    </div>
+
+                    <!-- End blog -->
+                </div>
+        </div>
+
+</body>
+
+</html>

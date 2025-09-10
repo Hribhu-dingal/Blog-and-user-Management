@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: rgb(185, 185, 185);
+            min-height: 100vh;
+        }
+
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #656464, #656464);
+            padding: 15px 20px;
+            border-radius: 10px;
+            color: #fff;
+            margin-bottom: 30px;
+        }
+
+
+        .btn-logout {
+            background: #fe4444;
+            color: #ffffff;
+            border: 1px solid #dc3545;
+        }
+
+        .btn-logout:hover {
+            background: #fff;
+            color: #cd0014;
+            border: 1px solid #dc3545;
+        }
+
+        /* Quick Links */
+        .link-card {
+            background: linear-gradient(135deg, #656464, #656464);
+            border: none;
+            border-radius: 15px;
+            color: #fff;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .link-card i {
+            color: #fff !important;
+        }
+
+        .link-card h6 {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="d-flex">
+
+        <!-- Main Content -->
+        <div class="content flex-grow-1 p-4">
+            <!-- Header -->
+            <div class="header d-flex justify-content-between align-items-center">
+                <h4 class="m-0">Admin Dashboard</h4>
+                <div class="d-flex align-items-center gap-3">
+
+                    <form action="/logout" method="POST" class="m-0">
+                        <button type="submit" class="btn btn-logout btn-sm">Logout</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="container-fluid mt-4">
+                <h5 class="mb-3 fw-bold">Tasks</h5>
+                <div class="row g-4">
+
+                    <!-- Users -->
+                    <div class="col-md-4 col-lg-3 ">
+                        <a href="/get/all-users" class="text-decoration-none">
+                            <div class="card shadow-sm text-center link-card">
+                                <div class="card-body">
+                                    <i class="bi bi-people-fill display-5"></i>
+                                    <h6>Manage Users</h6>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+
+                    <!-- Subcategories -->
+                    <div class="col-md-4 col-lg-3">
+                        <a href="/get/allBlogs" class="text-decoration-none">
+                            <div class="card shadow-sm text-center link-card">
+                                <div class="card-body">
+                                    <i class="bi bi-file display-5"></i>
+                                    <h6>Manage Blogs</h6>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

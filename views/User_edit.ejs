@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<%- include('./layouts/header') %>
+
+    <body>
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- navbar -->
+                <%-include('./layouts/navbar')%>
+                    <!-- End of navbar -->
+
+                    <!-- Add edit content -->
+                    <div class="container w-50 border rounded-3 py-3 px-5 mt-5  " style="background-color: rgb(218, 218, 213);">
+                        <h2>Edit User</h2>
+
+                        <% if (message && message.length> 0) { %>
+                            <div class="alert alert-primary">
+                                <p><%= message %></p>
+                            </div>
+                            <% } %>
+
+                                <form action="/user/update/<%=user._id%>" method="post" class="">
+                                    <div class="row mb-3">
+                                        <label for="name" class="form-label ">Name</label>
+                                        <div class="col-sm-10">
+                                            <input type="text" name="name" class="form-control" id="name" value="<%=user.name%>">
+                                        </div>
+                                    </div>
+                                    <div class="row mb-3">
+                                        <label for="name" class="form-label">Email</label>
+                                        <div class="col-sm-10">
+                                            <input type="text" name="brand" class="form-control" id="name" value="<%=user.email%>">
+                                        </div>
+                                    </div>
+                                    <div class="row mb-3">
+                                        <label for="description" class="form-label">Phone</label>
+                                        <div class="col-sm-10">
+                                            <input type="text" name="description" class="form-control" id="description" value="<%=user.phone%>">
+                                        </div>
+                                    </div>
+
+
+                                    <button type="submit" class="btn btn-primary">Update User</button>
+                                </form>
+                    </div>
+                    <!-- End of Edit product content -->
+
+            </div>
+        </div>
+
+        <!-- Bootstrap core JavaScript-->
+        <script src="/admin/vendor/jquery/jquery.min.js"></script>
+        <script src="/admin/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Core plugin JavaScript-->
+        <script src="/admin/vendor/jquery-easing/jquery.easing.min.js"></script>
+
+        <!-- Custom scripts for all pages-->
+        <script src="/admin/js/sb-admin-2.min.js"></script>
+
+        <!-- Page level plugins -->
+        <script src="/admin/vendor/chart.js/Chart.min.js"></script>
+        <script src="/admin/vendor/datatables/jquery.dataTables.min.js"></script>
+        <script src="/admin/vendor/datatables/dataTables.bootstrap4.min.js"></script>
+
+        <!-- Page level custom scripts -->
+        <script src="/admin/js/demo/chart-area-demo.js"></script>
+        <script src="/admin/js/demo/chart-pie-demo.js"></script>
+        <script src="/admin/js/demo/datatables-demo.js"></script>
+
+    </body>
+
+</html>
